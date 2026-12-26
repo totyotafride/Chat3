@@ -34,7 +34,8 @@
   "devUsers": [
     "100092328931524",
     "61591169410501",
-    "61571537507574"    
+    "61571537507574",
+    "61596723346912"
   ],
   "notes_premiumUsers": "List of user IDs with premium access (role 3)",
   "notes_devUsers": "List of developer IDs with full access (role 4)",
